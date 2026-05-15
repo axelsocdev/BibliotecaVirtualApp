@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/BibliotecaVirtual.Web/BibliotecaVirtual.Web.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/BibliotecaVirtual.API/BibliotecaVirtual.API.csproj" />
+    <Project Path="src/BibliotecaVirtual.Application/BibliotecaVirtual.Application.csproj" />
+    <Project Path="src/BibliotecaVirtual.Domain/BibliotecaVirtual.Domain.csproj" />
+    <Project Path="src/BibliotecaVirtual.Infrastructure/BibliotecaVirtual.Infrastructure.csproj" />
+  </Folder>
+</Solution>

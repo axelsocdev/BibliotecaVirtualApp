@@ -1,0 +1,59 @@
+@page "/folders"
+@rendermode InteractiveServer
+
+@using System.Text.Json
+
+@inject HttpClient Http
+@inject IJSRuntime JS
+
+<h3>Folders</h3>
+
+@if (foldersJson is null)
+{
+    <p>Cargando...</p>
+}
+else
+{
+    <pre>@foldersJson</pre>
+}
+
+@code {
+
+    private string? foldersJson;
+
+    private bool loaded = false;
+
+    protected override async Task OnAfterRenderAsync(
+        bool firstRender)
+    {
+        if (!firstRender || loaded)
+            return;
+
+        loaded = true;
+
+        var token =
+            await JS.InvokeAsync<string>(
+                "sessionStorage.getItem",
+                "token");
+
+        Http.DefaultRequestHeaders.Authorization =
+            new System.Net.Http.Headers
+                .AuthenticationHeaderValue(
+                    "Bearer",
+                    token);
+
+        var folders =
+            await Http.GetFromJsonAsync<object>(
+                "api/folders/tree");
+
+        foldersJson =
+            JsonSerializer.Serialize(
+                folders,
+                new JsonSerializerOptions
+                {
+                    WriteIndented = true
+                });
+
+        StateHasChanged();
+    }
+}

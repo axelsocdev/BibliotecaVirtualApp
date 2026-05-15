@@ -1,0 +1,104 @@
+@page "/files"
+@rendermode InteractiveServer
+
+@using Microsoft.AspNetCore.Components.Forms
+@inject HttpClient Http
+@inject IJSRuntime JS
+
+<h3>Files</h3>
+
+<p>Subir archivo demo</p>
+
+<input @bind="folderId" placeholder="Folder Id" />
+
+<br />
+<br />
+
+<InputFile OnChange="HandleFileSelected" />
+
+<br />
+<br />
+
+<button @onclick="Upload">
+    Subir
+</button>
+
+<br />
+<br />
+
+<p>@message</p>
+
+@code {
+
+    private string folderId = "";
+
+    private IBrowserFile? selectedFile;
+
+    private string message = "";
+
+    private bool loaded = false;
+
+    private async Task HandleFileSelected(
+        InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+    }
+
+    private async Task Upload()
+    {
+        if (selectedFile is null)
+        {
+            message = "Selecciona un archivo";
+            return;
+        }
+
+        var token =
+            await JS.InvokeAsync<string>(
+                "sessionStorage.getItem",
+                "token");
+
+        Http.DefaultRequestHeaders.Authorization =
+            new System.Net.Http.Headers
+                .AuthenticationHeaderValue(
+                    "Bearer",
+                    token);
+
+        using var content =
+            new MultipartFormDataContent();
+
+        using var stream =
+            selectedFile.OpenReadStream(
+                maxAllowedSize: 50_000_000);
+
+        content.Add(
+            new StreamContent(stream),
+            "file",
+            selectedFile.Name);
+
+        content.Add(
+            new StringContent(folderId),
+            "folderId");
+
+        content.Add(
+            new StringContent("Archivo Demo"),
+            "name");
+
+        content.Add(
+            new StringContent("Archivo subido desde Blazor"),
+            "description");
+
+        var response =
+            await Http.PostAsync(
+                "api/files/upload",
+                content);
+
+        if (response.IsSuccessStatusCode)
+        {
+            message = "Archivo subido";
+        }
+        else
+        {
+            message = "Error subiendo archivo";
+        }
+    }
+}

@@ -1,0 +1,11 @@
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\bin\Debug\net9.0\BibliotecaVirtual.Domain.deps.json
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\bin\Debug\net9.0\BibliotecaVirtual.Domain.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\bin\Debug\net9.0\BibliotecaVirtual.Domain.pdb
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\BibliotecaVirtual.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\BibliotecaVirtual.Domain.AssemblyInfoInputs.cache
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\BibliotecaVirtual.Domain.AssemblyInfo.cs
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\BibliotecaVirtual.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\BibliotecaVirtual.Domain.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\refint\BibliotecaVirtual.Domain.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\BibliotecaVirtual.Domain.pdb
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Domain\obj\Debug\net9.0\ref\BibliotecaVirtual.Domain.dll

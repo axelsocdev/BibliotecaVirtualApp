@@ -1,0 +1,15 @@
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\bin\Debug\net9.0\BibliotecaVirtual.Application.deps.json
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\bin\Debug\net9.0\BibliotecaVirtual.Application.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\bin\Debug\net9.0\BibliotecaVirtual.Application.pdb
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\bin\Debug\net9.0\BibliotecaVirtual.Domain.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\bin\Debug\net9.0\BibliotecaVirtual.Domain.pdb
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.csproj.AssemblyReference.cache
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.AssemblyInfoInputs.cache
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.AssemblyInfo.cs
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.csproj.CoreCompileInputs.cache
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\Bibliote.4CCB21D1.Up2Date
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\refint\BibliotecaVirtual.Application.dll
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\BibliotecaVirtual.Application.pdb
+C:\Users\Axel Gutierrez\Documents\development\dotnet-projects\bibliotecavirtual\src\BibliotecaVirtual.Application\obj\Debug\net9.0\ref\BibliotecaVirtual.Application.dll

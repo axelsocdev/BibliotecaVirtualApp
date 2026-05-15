@@ -1,0 +1,87 @@
+@page "/login"
+@rendermode InteractiveServer
+@inject HttpClient Http
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+<h3>Login</h3>
+
+<div style="width:300px">
+
+    <input
+        id="email"
+        name="email"
+        @bind="email"
+        placeholder="Correo"
+        style="width:100%" />
+
+    <br />
+    <br />
+
+    <input
+        id="password"
+        name="password"
+        type="password"
+        @bind="password"
+        placeholder="Password"
+        style="width:100%" />
+
+    <br />
+    <br />
+
+    <button @onclick="HandleLogin">
+        Ingresar
+    </button>
+
+    <br />
+    <br />
+
+    <p>@message</p>
+
+</div>
+
+@code {
+
+    private string email = "";
+
+    private string password = "";
+
+    private string message = "";
+
+    private async Task HandleLogin()
+    {
+        var request = new
+        {
+            Email = email,
+            Password = password
+        };
+
+        var response =
+            await Http.PostAsJsonAsync(
+                "api/auth/login",
+                request);
+
+        if (!response.IsSuccessStatusCode)
+        {
+            message = "Login incorrecto";
+            return;
+        }
+
+        var result =
+            await response.Content
+                .ReadFromJsonAsync<LoginResponse>();
+
+        await JS.InvokeVoidAsync(
+            "sessionStorage.setItem",
+            "token",
+            result!.Token);
+
+        Nav.NavigateTo("/dashboard");
+    }
+
+    public class LoginResponse
+    {
+        public string Token { get; set; }
+            = string.Empty;
+    }
+}

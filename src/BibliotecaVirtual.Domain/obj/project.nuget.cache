@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "4Xk9dYiRhuA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Axel Gutierrez\\Documents\\development\\dotnet-projects\\bibliotecavirtual\\src\\BibliotecaVirtual.Domain\\BibliotecaVirtual.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Axel Gutierrez\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.15\\microsoft.netcore.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\Axel Gutierrez\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.15\\microsoft.windowsdesktop.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\Axel Gutierrez\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.15\\microsoft.aspnetcore.app.ref.9.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

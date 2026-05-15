@@ -1,0 +1,84 @@
+@page "/auditlogs"
+@rendermode InteractiveServer
+@inject HttpClient Http
+@inject IJSRuntime JS
+<h3>Audit Logs</h3>
+
+@if (logs is null)
+{
+    <p>Cargando...</p>
+}
+else
+{
+    <table border="1">
+
+        <tr>
+            <th>Action</th>
+            <th>Entity</th>
+            <th>User</th>
+            <th>Date</th>
+        </tr>
+
+        @foreach (var log in logs)
+        {
+            <tr>
+                <td>@log.Action</td>
+                <td>@log.EntityName</td>
+                <td>@log.UserId</td>
+                <td>@log.CreatedAt</td>
+            </tr>
+        }
+
+    </table>
+}
+
+@code {
+
+    private List<AuditLog>? logs;
+
+    private bool loaded = false;
+
+    protected override async Task OnAfterRenderAsync(
+        bool firstRender)
+    {
+        if (!firstRender || loaded)
+            return;
+
+        loaded = true;
+
+        var token =
+            await JS.InvokeAsync<string>(
+                "sessionStorage.getItem",
+                "token");
+
+        Http.DefaultRequestHeaders.Authorization =
+            new System.Net.Http.Headers
+                .AuthenticationHeaderValue(
+                    "Bearer",
+                    token);
+
+        logs =
+            await Http.GetFromJsonAsync<List<AuditLog>>(
+                "api/auditlogs");
+
+        StateHasChanged();
+    }
+
+    public class AuditLog
+    {
+        public Guid Id { get; set; }
+
+        public string Action { get; set; }
+            = string.Empty;
+
+        public string EntityName { get; set; }
+            = string.Empty;
+
+        public string EntityId { get; set; }
+            = string.Empty;
+
+        public Guid? UserId { get; set; }
+
+        public DateTime CreatedAt { get; set; }
+    }
+}
